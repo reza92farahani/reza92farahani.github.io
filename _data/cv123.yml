@@ -4,15 +4,15 @@
     - name: Name
       value: Reza Farahani
     - name: Position
-      value: Postdoctoral Researcher and Lecturer
+      value: Univ. Ass. Postdoctoral Researcher and Lecturer
     - name: Email
       value: reza.farahani@aau.at
     - name: Website
       value: https://reza92farahani.github.io
     - name: Location
-      value: Klagenfurt, Austria
+      value: Wien, Austria
     - name: Research Interests
-      value: Distributed Systems, Edge–Cloud Computing, Serverless Computing, Sustainable AI, Intelligent Orchestration
+      value: Distributed Systems, Edge–Cloud-Space Computing, Serverless Computing, Sustainable AI, Intelligent Orchestration, Distributed Multimedia Systems, Network-Assisted Video Streaming, Software-Defined Networking, Edge Computing, Internet of Things (IoT)
 
 - title: Academic Positions
   type: time_table

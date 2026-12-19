@@ -22,28 +22,31 @@ nav_order: 6
 ---
 ## Invited Talks
 
+**Edge Intelligence: From Terrestrial to Aerial and Space Computing**  
+- Invited Talk, Beijing University of Posts and Telecommunications (BUPT), China, December 2026.
+
 **Multidimensional Elastic Service Management across the Edge–Cloud Continuum**  
 - Invited Talk, University of Reading, UK, November 2026.
 
 **How Much Compute, How Fast, at What Cost, and for What Quality? Multidimensional Elastic Service Management across the Edge–Cloud Continuum**  
 - Second Habilitation Talk, University of Klagenfurt, Austria, November 2026 ([Details](https://www.ftf.or.at/?p=9623)).
 
-**Sustainable and Serverless Service Management on the Edge–Cloud Continuum**,  
+**Sustainable and Serverless Service Management on the Edge–Cloud Continuum**  
 - First Habilitation Talk, University of Klagenfurt, Austria, Mar 2025 (▶ **[YouTube](https://www.youtube.com/watch?v=AN2VWnHO94o&t=98s)**).
 
 **Serverless Large Language Models: Edge vs. Cloud Deployment Trade-offs**
 - Grean AI Workshop organzied by EU ENFIELD Project, kranj, Slovenija,  March 2025.
   
-**Unveiling a Scalable and Sustainable Serverless Graph Processing System**,  
+**Unveiling a Scalable and Sustainable Serverless Graph Processing System** 
 - Online HiPEAC Webinar, Nov 2023.
 
-**Unveiling the Potential of the Edge–Cloud Continuum: Video Streaming and Graph Processing Use Cases**,  
+**Unveiling the Potential of the Edge–Cloud Continuum: Video Streaming and Graph Processing Use Cases**  
 - RAW Workshop (co-located with Euro-Par), Limassol, Cyprus, Aug 2023.
 
-**Collaborative Edge-Assisted Systems for HTTP Adaptive Video Streaming**,  
+**Collaborative Edge-Assisted Systems for HTTP Adaptive Video Streaming**  
 - 5G/6G Innovation Center, University of Surrey, UK, Jan 2023.
 
-**Modern Network-Assisted Delivery of Adaptive Video Streaming Services**,  
+**Modern Network-Assisted Delivery of Adaptive Video Streaming Services**  
 - Austrian Computer Science Day (ACSD), TU Graz, Austria, Jun 2023.
 
 ---

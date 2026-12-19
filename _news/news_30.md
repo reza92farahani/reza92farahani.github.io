@@ -1,6 +1,6 @@
 ---
 layout: post
-date: 2026-11-24
+date: 2026-12-15
 inline: true
 related_posts: false
 ---

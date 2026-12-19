@@ -43,8 +43,8 @@ I enjoy mentoring and supervising Master's thesis students and working closely w
 - **Yehea Eldib (Sept 2026 – present)**
   - TU Wien, Austria (Supervisor)
 
-- **Anton Martinovic (Sept 2026 – present)**
-  - TU Wien, Austria (Supervisor)
+<!-- - **Anton Martinovic (Sept 2026 – present)**
+  - TU Wien, Austria (Supervisor) -->
 
 - **Patrick Kruselburger (July 2026 – present)**
   - TU Wien, Austria (Supervisor)

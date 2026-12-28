@@ -81,6 +81,7 @@ journal reviewing, and workshop organization in distributed systems, edge-cloud 
 
 - IEEE Internet of Things Journal (**IoT 2026**)
 - IEEE Transactions on Network (**ToN 2026**)
+- IEEE Transactions on Big Data (**T-Data 2026**)
 - ACM Computing Survey (**CSUR 2026**)
 - IEEE Transactions on the Web (**Web 2026**)
 - IEEE Transactions on Network and Service Management (**TNSM 2022-2026**)
